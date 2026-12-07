@@ -25,10 +25,12 @@
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Java                     49 mins             ███████████████████░░░░░░   74.94 % 
+Kotlin                   14 mins             ██████░░░░░░░░░░░░░░░░░░░   22.34 % 
+SQL                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+IntelliJ IDEA            1 hr 5 mins         █████████████████████████   100.00 % 
 ```
 
 
