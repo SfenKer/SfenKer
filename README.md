@@ -21,22 +21,6 @@
 ![Adobe Illustrator](.github/assets/img/tools/illustrator.png)
 
 <!--START_SECTION:github-stats-->
-📊 **Weekly Coding Statistics** 
-
-```text
-💬 Programming Languages: 
-Rust                     7 hrs 31 mins       ██████████░░░░░░░░░░░░░░░   41.32 % 
-Java                     5 hrs 42 mins       ████████░░░░░░░░░░░░░░░░░   31.32 % 
-Kotlin                   4 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   22.35 % 
-TypeScript               50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
-
-🔥 Editors: 
-IntelliJ IDEA            10 hrs 39 mins      ███████████████░░░░░░░░░░   58.53 % 
-RustRover                7 hrs 31 mins       ██████████░░░░░░░░░░░░░░░   41.32 % 
-CLion                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
-```
-
 
 <!--END_SECTION:github-stats-->
 
