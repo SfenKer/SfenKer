@@ -25,15 +25,13 @@
 
 ```text
 💬 Programming Languages: 
-Rust                     6 hrs 10 mins       ██████████░░░░░░░░░░░░░░░   38.68 % 
-Java                     5 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   33.81 % 
-Kotlin                   3 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
-TypeScript               53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+Java                     8 hrs 13 mins       ████████████████░░░░░░░░░   63.92 % 
+Kotlin                   3 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   29.20 % 
+TypeScript               53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
 Shell Script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-IntelliJ IDEA            9 hrs 47 mins       ███████████████░░░░░░░░░░   61.32 % 
-RustRover                6 hrs 10 mins       ██████████░░░░░░░░░░░░░░░   38.68 % 
+IntelliJ IDEA            12 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 
