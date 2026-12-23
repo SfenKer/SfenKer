@@ -20,20 +20,9 @@
 ![Adobe Photoshop](.github/assets/img/tools/photoshop.png)
 ![Adobe Illustrator](.github/assets/img/tools/illustrator.png)
 
-<!--START_SECTION:github-stats-->
-📊 **Weekly Coding Statistics** 
+<!--BEGIN:coding-stats-->
 
-```text
-💬 Programming Languages: 
-Java                     3 hrs 56 mins       ███████████████████████░░   92.30 % 
-Kotlin                   19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
-
-🔥 Editors: 
-IntelliJ IDEA            4 hrs 16 mins       █████████████████████████   100.00 % 
-```
-
-
-<!--END_SECTION:github-stats-->
+<!--END:coding-stats-->
 
 📞 **Contact**
 
