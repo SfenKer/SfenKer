@@ -1,0 +1,34 @@
+name: 'Update Coding Stats'
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  main:
+    name: 'Update Coding Stats'
+    runs-on: 'ubuntu-latest'
+    steps:
+      - name: 'Checkout'
+        uses: 'actions/checkout@v7'
+      - name: 'Setup Python'
+        uses: 'actions/setup-python@v6'
+        with:
+          python-version: '3.13'
+      - name: 'Install Dependencies'
+        run: pip install requests
+      - name: 'Generate Coding Stats'
+        run: python .github/workflows/scripts/coding_stats.py
+        env:
+          WAKATIME_API_KEY: '${{ secrets.WAKATIME_TOKEN }}'
+      - name: 'Commit and Push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git commit -m "[auto] update coding stats" README.md
+            git push
+          fi
