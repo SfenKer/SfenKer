@@ -36,7 +36,7 @@ def fetch_stats(token):
 
 def make_row(item):
     bar = ("█" * round(item.percent / 4)).ljust(25, "░")
-    return f"{ item.name[:25].ljust(25) }{ item.text.ljust(20) }{ bar }   {item.percent:05.2f}% "
+    return f"{ item.name[:25].ljust(25) }{ item.text.ljust(20) }{ bar }   {item.percent:05.2f} % "
 
 def make_list(items):
     return "\n".join(map(make_row, items[:5])) or "No Activity Tracked This Week"
