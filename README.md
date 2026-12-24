@@ -25,11 +25,11 @@
 
 ```text
 💬 Programming Languages: 
-Java                     3 hrs 56 mins       ███████████████████████░░   92.30% 
-Kotlin                   19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70% 
+Java                     3 hrs 56 mins       ███████████████████████░░   92.30 % 
+Kotlin                   19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
 
 🔥 Editors: 
-IntelliJ IDEA            4 hrs 16 mins       █████████████████████████   100.00% 
+IntelliJ IDEA            4 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 <!--END:coding-stats-->
 
