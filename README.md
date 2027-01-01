@@ -25,14 +25,14 @@
 
 ```text
 💬 Programming Languages: 
-Java                     10 hrs 24 mins      ██████████████████░░░░░░░   71.16 % 
-TypeScript               2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
-Kotlin                   1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-Python                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
-Protocol Buffer          13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+Java                     9 hrs 22 mins       ████████████████░░░░░░░░░   63.91 % 
+TypeScript               2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
+Kotlin                   1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
+GLSL shader              41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+Python                   25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
 
 🔥 Editors: 
-IntelliJ IDEA            14 hrs 37 mins      █████████████████████████   100.00 % 
+IntelliJ IDEA            14 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 <!--END:coding-stats-->
 
